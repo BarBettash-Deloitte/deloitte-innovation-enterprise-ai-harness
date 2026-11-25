@@ -1,0 +1,9 @@
+name = "your-agent-name"
+description = "Use when <the situation that should trigger this agent>"
+owner = "your-github-handle"
+tools = ["codex"]
+status = "experimental"
+requires = []
+
+# Copy this file to codex/agents/<name>.toml.
+# The file name must match name. Replace the keys above, then add the agent config.

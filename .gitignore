@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+*.pem
+*.p12
+*.pfx
+credentials.json
+id_rsa
+id_ed25519
